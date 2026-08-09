@@ -1,0 +1,16 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+
+# XcodeGen — run `xcodegen generate` to recreate
+# MagicSort.xcodeproj is generated locally; commit project.yml instead
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
